@@ -1,0 +1,121 @@
+{
+  "heading": "GSG4Math_Multiplication Word Problems",
+  "topics": [
+    {
+      "heading": "Multiplication Word Problems",
+      "questions": [
+  {
+  "questionNo": 1,
+  "question": ["Ava is preparing drink boxes for a school event. There are 10 boxes, and each box contains 24 bottles.<br> What is the number of bottles packed?"],
+  "options": [
+    { "text": "220" },
+    { "text": "230" },
+    { "text": "240" },
+    { "text": "250" }
+  ],
+  "answer": 2
+},
+{
+  "questionNo": 2,
+  "question": ["Ava fills storage boxes with juice cans for delivery.<br> She packs 8 boxes, with 50 cans in each box.<br> Find the number of cans packed."],
+  "options": [
+    { "text": "360" },
+    { "text": "400" },
+    { "text": "420" },
+    { "text": "440" }
+  ],
+  "answer": 1
+},
+{
+  "questionNo": 3,
+  "question": ["Ava arranges cookies on a tray. She places 12 cookies in each row. There are 4 rows.<br> What is the number of cookies arranged?"],
+  "options": [
+    { "text": "36" },
+    { "text": "40" },
+    { "text": "44" },
+    { "text": "48" }
+  ],
+  "answer": 3
+},
+{
+  "questionNo": 4,
+  "question": ["Ava sets cupcakes on display trays. She places<b> 15 cupcakes in each row</b>. There are<b> 3 rows</b>.<br> Find the <b>number of cupcakes arranged.</b>"],
+  "options": [
+    { "text": "30" },
+    { "text": "40" },
+    { "text": "45" },
+    { "text": "50" }
+  ],
+  "answer": 2
+},
+{
+  "questionNo": 5,
+  "question": ["Ava is baking muffins for a small order. She makes<b> 5 batches of muffins</b>. Each batch contains <b>12 muffins</b>. <br>What is the <b>number of muffins baked?</b>"],
+  "options": [
+    { "text": "60" },
+    { "text": "65" },
+    { "text": "70" },
+    { "text": "75" }
+  ],
+  "answer": 0
+},
+{
+  "questionNo": 6,
+  "question": ["Ava is packing items for delivery. She prepares<b> 2 cake boxes, 3 trays, and 4 boxes of cookies</b>.<br> Each box of cookies contains <b>10 cookies.</b> What is the<b> number of cookies packed?</b>"],
+  "options": [
+    { "text": "20" },
+    { "text": "40" },
+    { "text": "30" },
+    { "text": "60" }
+  ],
+  "answer": 1
+},
+{
+  "questionNo": 7,
+  "question": ["Ava is arranging bakery items for an order. She prepares <b>3 cake boxes, 2 jars, and 5 packets of cupcakes</b>.<br> Each packet has 8 cupcakes.<br> What is the<b> number of cupcakes packed?</b>"],
+  "options": [
+    { "text": "16" },
+    { "text": "24" },
+    { "text": "40" },
+    { "text": "64" }
+  ],
+  "answer": 2
+},
+{
+  "questionNo": 8,
+  "question": ["Ava is arranging snack trays for delivery. Each tray measures <b>20 cm</b> in length. She lines up <b>5 trays</b> in a row.<br> What is the <b>total length of all trays?</b>"],
+  "options": [
+    { "text": "90 cm" },
+    { "text": "80 cm" },
+    { "text": "120 cm" },
+    { "text": "100 cm" }
+  ],
+  "answer": 3
+},
+{
+  "questionNo": 9,
+  "question": ["Ava packs cookies into small packs.<br> She prepares <b>6 packs</b>, and <b>each pack has 12 cookies</b>.<br> Find the <b>number of cookies packed.</b>"],
+  "options": [
+    { "text": "60" },
+    { "text": "72" },
+    { "text": "84" },
+    { "text": "96" }
+  ],
+  "answer": 1
+},
+{
+  "questionNo": 10,
+  "question": ["Ava prepares cupcake trays for a party.<br> She makes <b>8 trays</b>, and<b> each tray holds 12 cupcakes</b>.<br> What is the <b>number of cupcakes prepared?</b>"],
+  "options": [
+    { "text": "84" },
+    { "text": "90" },
+    { "text": "96" },
+    { "text": "108" }
+  ],
+  "answer": 2
+}
+]
+
+    }
+  ]
+}
